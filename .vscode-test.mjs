@@ -12,8 +12,11 @@
 // Linux without a display, run it under xvfb-run.
 import { defineConfig } from '@vscode/test-cli';
 
-/** The release of nimblescape TypeScript that the tests use, instead of the newest one of the Marketplace. */
-const TS_EXTENSION = 'nimblescape.nimblescape-typescript@0.2.0';
+/**
+ * The release of nimblescape TypeScript that the tests use, instead of the newest one of the Marketplace: 0.3.7 or newer
+ * compiles before the debug session, so the breakpoints of a program bind also with VS Code 1.151 on Linux.
+ */
+const TS_EXTENSION = 'nimblescape.nimblescape-typescript@0.3.7';
 
 export default defineConfig([
   {
